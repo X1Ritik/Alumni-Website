@@ -1,1 +1,2 @@
 Hello from Azure Cloud Shell
+Another line added
